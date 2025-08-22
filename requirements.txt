@@ -1,0 +1,14 @@
+llama-index>=0.10.0
+openai
+streamlit
+chromadb
+python-dotenv
+PyMuPDF
+tiktoken
+requests
+fastapi
+uvicorn
+docling
+docling-core
+transformers
+onnxruntime

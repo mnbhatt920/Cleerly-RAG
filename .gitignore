@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.cache/
+logs/
+outputs/
+artifacts/
+
+# RAG / Vector DB artifacts
+chroma_store/
+chroma/
+*.sqlite
+*.db
+*.parquet
+
+# Node / frontend
+node_modules/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
